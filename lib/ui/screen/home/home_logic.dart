@@ -41,6 +41,7 @@ class HomeLogic extends GetxController {
 
   /// Pull-to-refresh: reloads the list (and re-fires view_item_list,
   /// exactly like a real catalogue refetch would).
+  @override
   Future<void> refresh() async {
     await Future.delayed(const Duration(milliseconds: 600));
     _refresh();

@@ -13,9 +13,6 @@ import 'services/favourites_service.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // The app still runs before Firebase is configured (i.e. before
-  // `flutterfire configure` has been run): AnalyticsService then no-ops
-  // and mirrors every event to the debug console instead.
   var firebaseReady = false;
   try {
     await Firebase.initializeApp(

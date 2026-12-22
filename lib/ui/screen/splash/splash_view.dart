@@ -29,7 +29,7 @@ class SplashView extends StatelessWidget {
             Text(
               //'Firebase Analytics demo store',
               'Find All Your Favorite Things',
-              style: TextStyle(color: Colors.white.withOpacity(0.85)),
+              style: TextStyle(color: Colors.white.withValues(alpha: 0.85)),
             ),
             const SizedBox(height: 32),
             const CircularProgressIndicator(color: Colors.white),
