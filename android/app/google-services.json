@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "282944401079",
+    "project_id": "shop-demo-analytics-a37a4",
+    "storage_bucket": "shop-demo-analytics-a37a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282944401079:android:c448782bf4f6e0c63de732",
+        "android_client_info": {
+          "package_name": "com.example.shop_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJRVpv_ajCufhA6CMGZBfQNrCfk1zEXJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
